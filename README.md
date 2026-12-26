@@ -2,8 +2,13 @@
 
 Canonical repository: <https://github.com/CanYuzbey/game-att2>
 
-Game att2 is a single-player hell-loop roguelike concept in which the player's body
-is the build and Blood is simultaneously life, currency, and fuel.
+Design research and a deterministic Python combat simulator for a single-player
+roguelike, made with a collaborator. In the concept, the player's body is the build,
+and Blood is life, currency and fuel at the same time. The repository has no
+game-engine project or playable build.
+
+The simulator is in `Game_att2_Codex_Handoff_v0_6/src/game_att2_sim/`; the package
+README lists the commands that run it. The sections below are working notes.
 
 ## What exists now
 
